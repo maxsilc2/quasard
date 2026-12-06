@@ -107,7 +107,7 @@ class Store:
                 "system_config": {
                     "uniProxyUrl": "wss://uniproxy.alice.yandex.net/uni.ws",
                     "voiceDialogSettings": {"useProtoAliceApi": False},
-                    "onlineSpotterEnabled": False,
+                    "onlineSpotterEnabled": d.online_spotter,
                 },
             },
             "subscription": {"mode": "transaction"},
